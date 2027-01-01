@@ -1,15 +1,44 @@
-# m1l4n10
-<hr>
-<p align="center">
-🔗 Visit my Website [https://m1l4n10.is-a.dev/]<br><br>
-🔗 Visit my Linktree [https://linktree.m1l4n10.is-a.dev]
-</p>
-<hr><br>
-<img align="left" height="100%" src="https://lanyard.cnrad.dev/api/1215682123219079259"/>
-<p align="center">
-Hey, I'm m1l4n10.
-<br>
-based in Germany. I started coding at 12 and never really stopped. What began as pure curiosity turned into a real passion for building things on the web.
-I specialize in web development, crafting websites and interfaces from scratch using HTML, CSS, and JavaScript — all alongside school.
-<br>
-I'm self-taught, active on GitHub, and always working on something new, whether it's a personal project or just experimenting with ideas!
+![Milan / m1l4n10 — Developer Workspace, Germany](assets/profile/workspace.svg)
+
+Full-stack developer and student building web interfaces, practical tools, and self-hosted projects.
+
+[Portfolio](https://m1l4n10.is-a.dev/) · [Selected work](#featured-projects) · [Contact](#connect)
+
+---
+
+**About**
+
+I work on freelance web projects alongside my studies. My interests range from responsive interfaces and personal dashboards to running software on a Raspberry Pi 5. I deploy web apps with Vercel and Cloudflare and am currently exploring Next.js and Docker-based hosting.
+
+---
+
+![GitHub public activity chart](assets/profile/github-stats.svg)
+
+Public GitHub search counts for authored commits, pull requests and issues. Stars cover my non-fork repositories. Public repositories include forks. Snapshot: 2027-01-01.
+
+![GitHub contribution calendar](assets/profile/contributions.svg)
+
+![Technology index with logos](assets/profile/tech-stack.svg)
+
+![Language distribution by GitHub-reported bytes](assets/profile/languages.svg)
+
+---
+
+<a name="featured-projects"></a>
+**Featured projects**
+
+A collection of web apps, including [**muesic**](https://github.com/m1l4n10/projects/tree/main/muesic), a local music library with playlists, playback queues and recommendations, and [**FilmeX**](https://github.com/m1l4n10/projects/tree/main/FilmeX), an interface for discovering films and series.
+
+![Next.js](assets/profile/project-tech/nextjs.svg) ![React](assets/profile/project-tech/react.svg) ![TypeScript](assets/profile/project-tech/typescript.svg) ![HTML](assets/profile/project-tech/html.svg) ![CSS](assets/profile/project-tech/css.svg) ![JavaScript](assets/profile/project-tech/javascript.svg)
+
+[![m1l4n10.github.io — schematic layout](assets/profile/project-portfolio.svg)](https://github.com/m1l4n10/m1l4n10.github.io)
+
+The source of my personal portfolio, with responsive navigation, shared page components and a technology showcase.
+
+![HTML](assets/profile/project-tech/html.svg) ![CSS](assets/profile/project-tech/css.svg) ![JavaScript](assets/profile/project-tech/javascript.svg)
+
+[![linktree — schematic links](assets/profile/project-linktree.svg)](https://github.com/m1l4n10/linktree)
+
+A responsive, customizable link page that brings my social profiles together.
+
+![HTML](assets/profile/project-tech/html.svg) ![CSS](assets/profile/project-tech/css.svg) ![JavaScript](assets/profile/project-tech/javascript.svg)
