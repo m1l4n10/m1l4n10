@@ -1,9 +1,6 @@
 ![Milan / m1l4n10 — Developer Workspace, Germany](assets/profile/workspace.svg)
 
 Full-stack developer and student building web interfaces, practical tools, and self-hosted projects.
-
-[Portfolio](https://m1l4n10.is-a.dev/) · [Selected work](#featured-projects) · [Contact](#connect)
-
 ---
 
 **About**
@@ -13,8 +10,6 @@ I work on freelance web projects alongside my studies. My interests range from r
 ---
 
 ![GitHub public activity chart](assets/profile/github-stats.svg)
-
-Public GitHub search counts for authored commits, pull requests and issues. Stars cover my non-fork repositories. Public repositories include forks. Snapshot: 2027-01-01.
 
 ![GitHub contribution calendar](assets/profile/contributions.svg)
 
