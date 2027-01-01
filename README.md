@@ -24,16 +24,18 @@ I work on freelance web projects alongside my studies. My interests range from r
 
 A collection of web apps, including [**muesic**](https://github.com/m1l4n10/projects/tree/main/muesic), a local music library with playlists, playback queues and recommendations, and [**FilmeX**](https://github.com/m1l4n10/projects/tree/main/FilmeX), an interface for discovering films and series.
 
+---
+
 ![Next.js](assets/profile/project-tech/nextjs.svg) ![React](assets/profile/project-tech/react.svg) ![TypeScript](assets/profile/project-tech/typescript.svg) ![HTML](assets/profile/project-tech/html.svg) ![CSS](assets/profile/project-tech/css.svg) ![JavaScript](assets/profile/project-tech/javascript.svg)
 
 [![m1l4n10.github.io — schematic layout](assets/profile/project-portfolio.svg)](https://github.com/m1l4n10/m1l4n10.github.io)
 
 The source of my personal portfolio, with responsive navigation, shared page components and a technology showcase.
 
+---
+
 ![HTML](assets/profile/project-tech/html.svg) ![CSS](assets/profile/project-tech/css.svg) ![JavaScript](assets/profile/project-tech/javascript.svg)
 
 [![linktree — schematic links](assets/profile/project-linktree.svg)](https://github.com/m1l4n10/linktree)
 
 A responsive, customizable link page that brings my social profiles together.
-
-![HTML](assets/profile/project-tech/html.svg) ![CSS](assets/profile/project-tech/css.svg) ![JavaScript](assets/profile/project-tech/javascript.svg)
