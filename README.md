@@ -13,9 +13,9 @@ I work on freelance web projects alongside my studies. My interests range from r
 
 ![GitHub contribution calendar](assets/profile/contributions.svg)
 
-![Technology index with logos](assets/profile/tech-stack.svg)
-
 ![Language distribution by GitHub-reported bytes](assets/profile/languages.svg)
+
+![Technology index with logos](assets/profile/tech-stack.svg)
 
 ---
 
